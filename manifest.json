@@ -6,6 +6,14 @@
  "atualizado": "2026-12-28",
  "mods": [
   {
+   "nome": "abridged-2.0.2-neoforge-21.1.jar",
+   "modid": "abridged",
+   "grupo": "obrigatorios",
+   "tamanho": 217186,
+   "sha512": "5bf522ff49f52871ab340dad27c404da91e0aa83fc03e3efb06f8f587f7c74cf8f91a4c57d987275b6cd303420fa363f7ebd11d656911b49554a1bf114455336",
+   "url": "https://mediafilez.forgecdn.net/files/8327/782/abridged-2.0.2-neoforge-21.1.jar"
+  },
+  {
    "nome": "Apotheosis-1.21.1-8.9.1.jar",
    "modid": "apotheosis",
    "grupo": "obrigatorios",
@@ -38,6 +46,38 @@
    "url": "https://cdn.modrinth.com/data/DfxVkOAO/versions/pWfxcfO2/ApothicSpawners-1.21.1-1.4.0.jar"
   },
   {
+   "nome": "Aquaculture-1.21.1-2.7.22.jar",
+   "modid": "aquaculture",
+   "grupo": "obrigatorios",
+   "tamanho": 608905,
+   "sha512": "f595a94cb5caf683ceebc01dc5265df934ecb0e6e0e01aec8934bc79193150eb198de56f9e5638561252cbc9a8f39ae3fcffdfe26cef72858c30c6e94dd24d2c",
+   "url": "https://mediafilez.forgecdn.net/files/9426/623/Aquaculture-1.21.1-2.7.22.jar"
+  },
+  {
+   "nome": "aquamirae-neoforge-1.21.1-7.2.13.jar",
+   "modid": "aquamirae",
+   "grupo": "obrigatorios",
+   "tamanho": 26105694,
+   "sha512": "90fe46c41a0f44b1cdc64cf59e4000b7e20af3edbde8695b5c1350fe044123f02f6ba1f2b50f435bd1e12c5587a21be3cf77f078060a2029a943f8da6d9f9395",
+   "url": "https://cdn.modrinth.com/data/k23mNPhZ/versions/lKu7coya/aquamirae-neoforge-1.21.1-7.2.13.jar"
+  },
+  {
+   "nome": "archers-neoforge-3.1.3+1.21.1.jar",
+   "modid": "archers",
+   "grupo": "obrigatorios",
+   "tamanho": 903289,
+   "sha512": "97f0f02d8f4dd8ab655ef6eb08b04e9345b6dc1ad72ad6a385617fa78cc0be9e8ec3209ca1c15fd03bf29a0ee844481f673278996a77b7f8d7949b2e80adaa52",
+   "url": "https://mediafilez.forgecdn.net/files/8982/143/archers-neoforge-3.1.3%2B1.21.1.jar"
+  },
+  {
+   "nome": "armor_model_api-neoforge-1.1.0+1.21.1.jar",
+   "modid": "armor_model_api",
+   "grupo": "obrigatorios",
+   "tamanho": 91856,
+   "sha512": "01c6d40824aaacbfcf3b57a8e368959f7a16e067dbf397b55e5dd7803bd9e65595b8967c0c1a19dfbbd46e1fb2c7ad2e2adf968509ec8fc1a2e77e8623c61c68",
+   "url": "https://cdn.modrinth.com/data/onz2NN2n/versions/QRkmKYGJ/armor_model_api-neoforge-1.1.0%2B1.21.1.jar"
+  },
+  {
    "nome": "ars_creo-1.21.1-5.4.0.jar",
    "modid": "ars_creo",
    "grupo": "obrigatorios",
@@ -60,6 +100,62 @@
    "tamanho": 3691171,
    "sha512": "5b2e8f46fde75912e5e83fd1871b4d7fad1b020794939b1f564e3d55bc11593074a362d34866be71788524d8fe544b4fb39bd92eab5da1bf9f55c8f517dcc281",
    "url": "https://mediafilez.forgecdn.net/files/7642/730/ars_technica-1.21.1-2.7.6.jar"
+  },
+  {
+   "nome": "artifacts-neoforge-13.2.5.jar",
+   "modid": "artifacts",
+   "grupo": "obrigatorios",
+   "tamanho": 1086922,
+   "sha512": "9079bc8a22c237881b22b38027bbab2a8a2e685a1f49c1e1e0e5796f3e0a5509a130d73753c7b2980f12e4f00845f8e8c967ee969f1eadcd52139c2780afe09d",
+   "url": "https://mediafilez.forgecdn.net/files/8791/899/artifacts-neoforge-13.2.5.jar"
+  },
+  {
+   "nome": "auroral-1.21.1-1.1.6.jar",
+   "modid": "auroral",
+   "grupo": "obrigatorios",
+   "tamanho": 2222555,
+   "sha512": "0ce10f738be8afa33ae1b094ace8c0e7f177dbc0e3f6c2a763443b1def347478696cdeaa41f051ae7f07c219bd94ceebcaf14c132ee2a2546b6296aa61961838",
+   "url": "https://mediafilez.forgecdn.net/files/9769/454/auroral-1.21.1-1.1.6.jar"
+  },
+  {
+   "nome": "azurelib-neo-1.21.1-3.2.17.jar",
+   "modid": "azurelib",
+   "grupo": "obrigatorios",
+   "tamanho": 1439669,
+   "sha512": "f71ea7694d35b1fc6bc8cbbbe4a79e78374907d01335d714bd2b88446dda06cb4e51b46f149cc295e78221c66c8ed2a405f0b966629ef6a9a1a5774dec3b941b",
+   "url": "https://cdn.modrinth.com/data/7zlUOZvb/versions/ZptEB9xT/azurelib-neo-1.21.1-3.2.17.jar"
+  },
+  {
+   "nome": "betterarcheology-neoforge-1.21.1-1.3.9.jar",
+   "modid": "betterarcheology",
+   "grupo": "obrigatorios",
+   "tamanho": 3106751,
+   "sha512": "c539aac7eee3ec51d55e9c053d4ad29ee467c9ef6d1206a33a15b7ad5c7937f684453f856ed304b657e6baa8bcc63c6fd56090c46d2d6ff1dcefd0f854a943c2",
+   "url": "https://mediafilez.forgecdn.net/files/9099/893/betterarcheology-neoforge-1.21.1-1.3.9.jar"
+  },
+  {
+   "nome": "block_factorys_bosses-2.1.2-neo-1.21.1.jar",
+   "modid": "block_factorys_bosses",
+   "grupo": "obrigatorios",
+   "tamanho": 23943105,
+   "sha512": "9a2b58bd7c15c15f089d87bdd1ac5b8cccaeab6a28518b9a10336e811334aba7e42c9cae7733a5fd7125ebce28554b0dea530cb7f86ecb85617203d948590344",
+   "url": "https://mediafilez.forgecdn.net/files/8123/167/block_factorys_bosses-2.1.2-neo-1.21.1.jar"
+  },
+  {
+   "nome": "bookofdragons-1.4.3-1.21.1.jar",
+   "modid": "bookofdragons",
+   "grupo": "obrigatorios",
+   "tamanho": 16124728,
+   "sha512": "33a2ad2743ebe37d4f594608832b89d779f50eaa5dc4004686684f7610c73cca49daebe9551be285564e5b6a38e9c6420ff3e9509fd9fec841f46a16ba29958e",
+   "url": "https://mediafilez.forgecdn.net/files/10636/945/bookofdragons-1.4.3-1.21.1.jar"
+  },
+  {
+   "nome": "bundle-api-neoforge-1.1.0.jar",
+   "modid": "bundleapi",
+   "grupo": "obrigatorios",
+   "tamanho": 64124,
+   "sha512": "b9775122f35f84a361342b1968ba132ab627d2b253d46e2382283af57f9d3f53e6138bb9afe7b32e992f63317c84ccadb78ec28e2791b5f97dbe9c65e4a5d289",
+   "url": "https://cdn.modrinth.com/data/n8QN6Z1a/versions/w5F5wdko/bundle-api-neoforge-1.1.0.jar"
   },
   {
    "nome": "citadel-2.7.1-1.21.1.jar",
@@ -110,12 +206,68 @@
    "url": "https://cdn.modrinth.com/data/N9QToVpw/versions/AEMRNsNS/create_ultimate_factory-2.2.4-neoforge-1.21.1.jar"
   },
   {
+   "nome": "Custom Nether Portals - Neoforge - MC 1.21.1- 3.0.0.jar",
+   "modid": "customnetherportals",
+   "grupo": "obrigatorios",
+   "tamanho": 65809,
+   "sha512": "b9844948b34b2e8b1cbae37055cbaf7e507c83a8a041da2d4914311387b1b40d25a7db37e054ef0e802dfedaed50eb4cd396c2f0c1ef9543639e8f010fdc9f20",
+   "url": "https://mediafilez.forgecdn.net/files/8982/155/Custom%20Nether%20Portals%20-%20Neoforge%20-%20MC%201.21.1-%203.0.0.jar"
+  },
+  {
    "nome": "doubledoors-1.21.1-7.6.jar",
    "modid": "doubledoors",
    "grupo": "obrigatorios",
    "tamanho": 70984,
    "sha512": "1f58b0c972169940fb0222a5441dde030486e79fc868bbfaee8b40c1066ea0291f58522916a202c94eac1019d12c1d5136c12d667fed641b45de21141856c3db",
    "url": "https://cdn.modrinth.com/data/JrvR9OHr/versions/MozdqFHY/doubledoors-1.21.1-7.6.jar"
+  },
+  {
+   "nome": "DungeonsArise-1.21.1-2.1.68-release.jar",
+   "modid": "dungeons_arise",
+   "grupo": "obrigatorios",
+   "tamanho": 11842679,
+   "sha512": "cf87e06c8a49c9147fac2cf4d218d0e0eb56bb75819ab85f84ed7ae775bb3e259e2ebd5c423696d4d9026f6a69698babf5e7c82c74e480fbbf107359ef30a97e",
+   "url": "https://cdn.modrinth.com/data/8DfbfASn/versions/XIRJSFQ0/DungeonsArise-1.21.1-2.1.68-release.jar"
+  },
+  {
+   "nome": "exposure-neoforge-1.21.1-1.9.21.jar",
+   "modid": "exposure",
+   "grupo": "obrigatorios",
+   "tamanho": 2206630,
+   "sha512": "920602f69d1b115956553a351538a0d75b48fc7a2df3a0c8c9c83b7f046d32a46c7b77ad530f9e4119d3b6e4ed405f76133aedbf3135e5ece12435e14a84fef4",
+   "url": "https://mediafilez.forgecdn.net/files/9529/806/exposure-neoforge-1.21.1-1.9.21.jar"
+  },
+  {
+   "nome": "fantasy-armor-1.3.1-1.21.1-neoforge.jar",
+   "modid": "fantasy_armor",
+   "grupo": "obrigatorios",
+   "tamanho": 581620,
+   "sha512": "44d055a9a5892f342bc16f4c0c489f49b2b68babf3a1dd244b450792aa49e27b99785f72faee3092ab3869c3e2b476c303873ff3f79eee446ec6c879838daa22",
+   "url": "https://mediafilez.forgecdn.net/files/9407/990/fantasy-armor-1.3.1-1.21.1-neoforge.jar"
+  },
+  {
+   "nome": "faunaengine-1.4+1.21.1-neoforge.jar",
+   "modid": "faunaengine",
+   "grupo": "obrigatorios",
+   "tamanho": 4723352,
+   "sha512": "36a577051f7653ad564a1fd4607f6cb5c1e7504d1e082b8ec02e4f4f4ecaed2ac5dd803101bf75d7d24cd15eadd48ce573310daec02351c56cbcd19b930fef01",
+   "url": "https://cdn.modrinth.com/data/94WRYNtT/versions/HjXQxHOm/faunaengine-1.4%2B1.21.1-neoforge.jar"
+  },
+  {
+   "nome": "forbidden_arcanus-1.21.1-2.6.2.jar",
+   "modid": "forbidden_arcanus",
+   "grupo": "obrigatorios",
+   "tamanho": 3408442,
+   "sha512": "b4a1bab0d4299abe52cafe5f41f299aeb243484d96b5c205f8d937a45f9abd3080353c91d49cc51713083dc144267b186015821b37e92d9a7024fabe963c87cf",
+   "url": "https://mediafilez.forgecdn.net/files/9308/904/forbidden_arcanus-1.21.1-2.6.2.jar"
+  },
+  {
+   "nome": "fragmentum-5.6.0+1.21.1-neoforge.jar",
+   "modid": "fragmentum",
+   "grupo": "obrigatorios",
+   "tamanho": 8066262,
+   "sha512": "08705dad6f71a55b6d87dc16894c8400b7c7a8435cd12cd91581360c49d9657ef2b65f67d65380147d6312ed03ce8875c91f70d06caafe4fd7879c9d6d0d29d6",
+   "url": "https://cdn.modrinth.com/data/49C5QgTK/versions/7eF6sqOL/fragmentum-5.6.0%2B1.21.1-neoforge.jar"
   },
   {
    "nome": "FramedBlocks-10.6.3.jar",
@@ -134,12 +286,44 @@
    "url": "https://cdn.modrinth.com/data/p19vrgc2/versions/YshEcCxT/fusion-1.3.20-neoforge-mc1.21.1.jar"
   },
   {
+   "nome": "fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
+   "modid": "fzzy_config",
+   "grupo": "obrigatorios",
+   "tamanho": 2392720,
+   "sha512": "7ea074ac2bee3471a213ed6e55d3beafded16631ea517ecbc6711324f6af82b697c9d391aaadcefff67eda13d5dcc2bfb5011373c73a7015761060b6d89cf15c",
+   "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/jRuOkBAG/fzzy_config-0.7.7%2Bfix1%2B1.21%2Bneoforge.jar"
+  },
+  {
+   "nome": "GatewaysToEternity-1.21.1-5.1.0.jar",
+   "modid": "gateways",
+   "grupo": "obrigatorios",
+   "tamanho": 646451,
+   "sha512": "d36808881eebad83e3d922e0fc77bcd99d40d5997b5b68bdd8a6509e110e6a5a48c38f70826425316487cc87934d5bff947c1dd2eacdcd7bba5d39e03bf288a0",
+   "url": "https://mediafilez.forgecdn.net/files/6926/284/GatewaysToEternity-1.21.1-5.1.0.jar"
+  },
+  {
    "nome": "GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
    "modid": "glitchcore",
    "grupo": "obrigatorios",
    "tamanho": 90717,
    "sha512": "7a009ed163d03536fdfaee7b37cb1ec3073204dffcb06a683369aa88da8dbc3780b0ac69d466bb32a3ad9394c97b698d0fda676e1b4dd4edfc50ac5aa2283c32",
    "url": "https://cdn.modrinth.com/data/s3dmwKy5/versions/S2TfWrZR/GlitchCore-neoforge-1.21.1-2.1.0.2.jar"
+  },
+  {
+   "nome": "goety-3.2.4.jar",
+   "modid": "goety",
+   "grupo": "obrigatorios",
+   "tamanho": 98654829,
+   "sha512": "eeb1bc65ed0c28ab4108b2e1cf6e8ac8c0d3ccdd43163b0af6908782efd3894a9fd87044ad38ed6ff4edd73aea2ff5fd81162868723db34c0fd4c3882435cc74",
+   "url": "https://mediafilez.forgecdn.net/files/10327/46/goety-3.2.4.jar"
+  },
+  {
+   "nome": "immersive_melodies-neoforge-0.8.6-1.21.1.jar",
+   "modid": "immersive_melodies",
+   "grupo": "obrigatorios",
+   "tamanho": 5573555,
+   "sha512": "7497113797065fd733bc07e29e485188d2a44f7ae7a14bbee46619d9089e70533607b02ce96469dffbbbbc6e062b078614ecaba31fa8371c2d160fb0ded38925",
+   "url": "https://mediafilez.forgecdn.net/files/10061/556/immersive_melodies-neoforge-0.8.6-1.21.1.jar"
   },
   {
    "nome": "immersive_seasons-neoforge-3.0.4+1.21.1.jar",
@@ -158,6 +342,14 @@
    "url": "https://mediafilez.forgecdn.net/files/8974/633/interiors-0.6.1%20v3.jar"
   },
   {
+   "nome": "inventorypets-2.3.0.jar",
+   "modid": "inventorypets",
+   "grupo": "obrigatorios",
+   "tamanho": 8076624,
+   "sha512": "b245ac78ac8ee156307c448655878d5cd08feed6e92a5ce35c6fec0ffd7d5778cc7d02ee6b5c2c3235e3b42b1b52658968f2496ab0c7b734941eadd4e8c1a0b7",
+   "url": "https://mediafilez.forgecdn.net/files/10584/477/inventorypets-2.3.0.jar"
+  },
+  {
    "nome": "irons_lib-1.21.1-2.5.0.jar",
    "modid": "irons_lib",
    "grupo": "obrigatorios",
@@ -174,12 +366,52 @@
    "url": "https://cdn.modrinth.com/data/s4OWxYQQ/versions/ZRR0xe46/irons_spellbooks-1.21.1-3.16.5.jar"
   },
   {
+   "nome": "jewelry-neoforge-2.5.2-1.21.1.jar",
+   "modid": "jewelry",
+   "grupo": "obrigatorios",
+   "tamanho": 628289,
+   "sha512": "e9403e9a9a6a9cee45ac288358b540a8a858ff0cf1021306de7275fd49c4a2d831e455e659e36a2b22f4093d44a8c66b4e6afc0847de6808947ddfd1f9eb9155",
+   "url": "https://mediafilez.forgecdn.net/files/10646/886/jewelry-neoforge-2.5.2-1.21.1.jar"
+  },
+  {
+   "nome": "kotlinforforge-5.14.0-all.jar",
+   "modid": "",
+   "grupo": "obrigatorios",
+   "tamanho": 7545646,
+   "sha512": "d57d343ec737e4f2eef21a5e06a946b68c5694db4bc379f39e241a153ef134bb1d40c5871a0ba5e6379cde9dc8b5993945092807503fd22a21c9c3036c47f913",
+   "url": "https://cdn.modrinth.com/data/ordsPcFz/versions/v0NdfFtE/kotlinforforge-5.14.0-all.jar"
+  },
+  {
+   "nome": "L_Ender's Cataclysm 1.21.1-3.33.jar",
+   "modid": "cataclysm",
+   "grupo": "obrigatorios",
+   "tamanho": 73375667,
+   "sha512": "289f6e8364a6e432f34803a47cff8381899a1df0fdc675170323b43fd1c09579b1320d8b4e0de5df65c609b738d450c13c89e240d6d79f607888da26b7724947",
+   "url": "https://mediafilez.forgecdn.net/files/8931/182/L_Ender%27s%20Cataclysm%201.21.1-3.33.jar"
+  },
+  {
+   "nome": "lionfishapi-3.1.jar",
+   "modid": "lionfishapi",
+   "grupo": "obrigatorios",
+   "tamanho": 91596,
+   "sha512": "fdd90f19d0424c3a837111291d6ac1547d62cbcedd43b74d3a8946912f9c5212a5ea239a6969eccf678289bcb77cbb9a937db01fdaf60e57826f9a99893d19cb",
+   "url": "https://cdn.modrinth.com/data/FoVacERa/versions/fTRMVgyZ/lionfishapi-3.1.jar"
+  },
+  {
    "nome": "lodestone-1.21.1-1.8.2.jar",
    "modid": "lodestone",
    "grupo": "obrigatorios",
    "tamanho": 818829,
    "sha512": "6917080339b982d96cb4a7c98205ade5d89730191bc9113f4f8cd36bb1a760a91ad2421c8869c7063f8dea22a200d7d1896e0bb5e0e64119bb7590e32a998a23",
    "url": "https://cdn.modrinth.com/data/bN3xUWdo/versions/CohX6yP1/lodestone-1.21.1-1.8.2.jar"
+  },
+  {
+   "nome": "mahoutsukai-1.21.1-v1.36.32.jar",
+   "modid": "mahoutsukai",
+   "grupo": "obrigatorios",
+   "tamanho": 5131438,
+   "sha512": "adc16205b292bd86d0ffa67e82e90ae2c02a1b8a31a1888127baa1caca3b86a8221bc7f0823bd7f95d4ce507090ce3e362b1cb10ca78b9f1a0dee4adf4773efa",
+   "url": "https://mediafilez.forgecdn.net/files/10453/202/mahoutsukai-1.21.1-v1.36.32.jar"
   },
   {
    "nome": "malum-1.21.1-1.8.2.jar",
@@ -198,6 +430,70 @@
    "url": "https://cdn.modrinth.com/data/GURcjz8O/versions/aQ7rY7ng/mcw-bridges-3.1.2-mc1.21.1neoforge.jar"
   },
   {
+   "nome": "mobs_of_mythology-neoforge-1.21.1-3.1.0.jar",
+   "modid": "mobs_of_mythology",
+   "grupo": "obrigatorios",
+   "tamanho": 1104772,
+   "sha512": "537cd37e897db58b04f7ed12ce6b52340d7c777d09cfbe55b9efb900139e2e2dc94532dec6f67b59daebcc62ad747dfc4cb55a7fc1f139852402ca68ee6cc58b",
+   "url": "https://mediafilez.forgecdn.net/files/9622/55/mobs_of_mythology-neoforge-1.21.1-3.1.0.jar"
+  },
+  {
+   "nome": "modonomicon-1.21.1-neoforge-1.124.1.jar",
+   "modid": "modonomicon",
+   "grupo": "obrigatorios",
+   "tamanho": 2442277,
+   "sha512": "f39a9e6d656e3d58ecd83fc10cb261d3161ea137e5bfa8f26fd0ffe460944c5ba5b116905f2239639118961d86896fd26161589c8249e959fea5c5c1330f3d5e",
+   "url": "https://cdn.modrinth.com/data/692GClaE/versions/joDGkXo9/modonomicon-1.21.1-neoforge-1.124.1.jar"
+  },
+  {
+   "nome": "MoogsStructureLib-neoforge-1.21.1-4.1.1.jar",
+   "modid": "moogs_structures",
+   "grupo": "obrigatorios",
+   "tamanho": 1185512,
+   "sha512": "3b4b40300775ef3e66fcf2053090fa7b50878bcd7ce3b0415e6f6b36248a274b367b1cb0885f21777492ea0e00aca18a4d50cf00053f7a2c5fa7a3904b0954a7",
+   "url": "https://cdn.modrinth.com/data/1oUDhxuy/versions/lS90J0dm/MoogsStructureLib-neoforge-1.21.1-4.1.1.jar"
+  },
+  {
+   "nome": "MoogsVoyagerStructures-universal-1.21-5.2.1.jar",
+   "modid": "",
+   "grupo": "obrigatorios",
+   "tamanho": 2346700,
+   "sha512": "62709546b44966bd3e1ace4d2659c1852af0db2c74a5bd02ec8883e88b41867aeccac13aee0d7f27ef5106d071fda73397e7c42dc77ec85653a8245407458c09",
+   "url": "https://mediafilez.forgecdn.net/files/10171/333/MoogsVoyagerStructures-universal-1.21-5.2.1.jar"
+  },
+  {
+   "nome": "MoreVillagers-Re-1.21.1-neoforge-1.26.11.2.jar",
+   "modid": "morevillagers",
+   "grupo": "obrigatorios",
+   "tamanho": 491237,
+   "sha512": "fad36106f50451003635a783bcfaa9de3e6dd99acb05376cf307c82262116c1479469d8f583f4b02e836efcc7ac183b93420a16f6d87e2f564433237a66e1173",
+   "url": "https://cdn.modrinth.com/data/1fOqTPRO/versions/8jkV5gGS/MoreVillagers-Re-1.21.1-neoforge-1.26.11.2.jar"
+  },
+  {
+   "nome": "mowziesmobs-1.21.1-1.8.2.jar",
+   "modid": "mowziesmobs",
+   "grupo": "obrigatorios",
+   "tamanho": 36042925,
+   "sha512": "ab10d2f759df613d5094bac26c5a8bbe144786699018f7e4ae027fc4a86632aa7f96206f2c8be9970338eadef42539614a19b41d0d70b6216c3ed1c4c4421f0a",
+   "url": "https://mediafilez.forgecdn.net/files/7760/267/mowziesmobs-1.21.1-1.8.2.jar"
+  },
+  {
+   "nome": "NightLib-Neoforge-1.21.1-1.4.0.jar",
+   "modid": "nightlib",
+   "grupo": "obrigatorios",
+   "tamanho": 21391,
+   "sha512": "efab32b80e3076f152a4f9541ce7681dfd8c7fa26dfa5809f70d77cd7525cb915e237a4fcc807620889fd03bad1365c7823063820f3cc21a5bdf0f75b5a2c045",
+   "url": "https://mediafilez.forgecdn.net/files/9977/795/NightLib-Neoforge-1.21.1-1.4.0.jar"
+  },
+  {
+   "nome": "occultism-1.21.1-neoforge-1.228.0.jar",
+   "modid": "occultism",
+   "grupo": "obrigatorios",
+   "tamanho": 6963111,
+   "sha512": "6ac69af2ba5d2cb4699d0127eeb10199aa7479c3c2ecc30057c0d0ff10a44f40c4a82faac6606a4423aa6d67ed1960b15d13ad04d7a83053215239b53b91fc48",
+   "url": "https://mediafilez.forgecdn.net/files/10080/419/occultism-1.21.1-neoforge-1.228.0.jar"
+  },
+  {
    "nome": "OctoLib-NEOFORGE-0.6.3.3+1.21.jar",
    "modid": "octolib",
    "grupo": "obrigatorios",
@@ -214,12 +510,28 @@
    "url": "https://cdn.modrinth.com/data/LN9BxssP/versions/uZLakkSz/papyrus-1.0.0-neoforge-mc1.21.jar"
   },
   {
+   "nome": "ParCool-1.21.1-4.0.2.0.jar",
+   "modid": "parcool",
+   "grupo": "obrigatorios",
+   "tamanho": 1265497,
+   "sha512": "9616bfac6f6385dbb4de46a2db1d0220911cf066559f10aa89b8391412dae9a15faa505626198981233dafd4dd7a37845003143b94eb618ca15643ea33b4fc9b",
+   "url": "https://mediafilez.forgecdn.net/files/9415/760/ParCool-1.21.1-4.0.2.0.jar"
+  },
+  {
    "nome": "primalmagick-neoforge-1.21.1-6.0.7.jar",
    "modid": "primalmagick",
    "grupo": "obrigatorios",
    "tamanho": 9408493,
    "sha512": "91f578f9e7898275fcc6fc2f474a1e81901e51eb0f0bff074f2f2776c9d11a18eb075ebd9e381bd7afe8070837773345a751658f48c4bdc458b1c2ac808931ea",
    "url": "https://cdn.modrinth.com/data/VlgDBPBy/versions/zdRhg0nF/primalmagick-neoforge-1.21.1-6.0.7.jar"
+  },
+  {
+   "nome": "ranged_weapon_api-neoforge-3.0.0+1.21.1.jar",
+   "modid": "ranged_weapon_api",
+   "grupo": "obrigatorios",
+   "tamanho": 163099,
+   "sha512": "e6a1c0de80b07f65874e2d9999ef7e98f7b5cce3c871a1bec7cbb74c693b34080563c25bd87c36fccd42f25c51dee183192e97d65ebd2c780a8a08adde13fd68",
+   "url": "https://cdn.modrinth.com/data/AqaIIO6D/versions/WxNYN3Zh/ranged_weapon_api-neoforge-3.0.0%2B1.21.1.jar"
   },
   {
    "nome": "Rats Reborn-1.21.1-9.0.0.jar",
@@ -254,12 +566,52 @@
    "url": "https://cdn.modrinth.com/data/OCJRPujW/versions/hcBUHkAt/relics-1.21.1-0.12.15.jar"
   },
   {
+   "nome": "resourcefulconfig-neoforge-1.21-3.0.11.jar",
+   "modid": "resourcefulconfig",
+   "grupo": "obrigatorios",
+   "tamanho": 341009,
+   "sha512": "8e4ccc37732b3f5190e7e98df34dbc1339fe614494fcabf1aeaeab9ad8e5993522964b51be31882000c08c48a6d0096b5458364415bb81f2b2b775a7daf2eb87",
+   "url": "https://cdn.modrinth.com/data/M1953qlQ/versions/lSbyRD6v/resourcefulconfig-neoforge-1.21-3.0.11.jar"
+  },
+  {
+   "nome": "rogues-neoforge-3.1.3+1.21.1.jar",
+   "modid": "rogues",
+   "grupo": "obrigatorios",
+   "tamanho": 1751945,
+   "sha512": "2a2eb952c4aa74d67fccaca43b01f4769d92c0695d0af1d37580ff4c777d719717c6359d96e00df251d75d47111d437043c4541fd3622d96f2568bbf69bbe13d",
+   "url": "https://mediafilez.forgecdn.net/files/8982/142/rogues-neoforge-3.1.3%2B1.21.1.jar"
+  },
+  {
+   "nome": "runes-neoforge-1.3.2+1.21.1.jar",
+   "modid": "runes",
+   "grupo": "obrigatorios",
+   "tamanho": 329875,
+   "sha512": "df0a53a540e886223004a42e9b3f40e331d0d004bd60ecd433ea058515092ad7dc81c31a876b441b6c2ca007d9dfbcb699810495e0608f6bbf29cec46b057339",
+   "url": "https://cdn.modrinth.com/data/lP9Yrr1E/versions/Br4oP4M6/runes-neoforge-1.3.2%2B1.21.1.jar"
+  },
+  {
    "nome": "SereneSeasons-neoforge-1.21.1-10.1.0.9.jar",
    "modid": "sereneseasons",
    "grupo": "obrigatorios",
    "tamanho": 163020,
    "sha512": "a85209de65af7999b29af850e05ad3a045c208a005ec3a7e4e66a58f1c9d90fda501ba80a6245209a4aad856ee053c21c4f679efe8c02981746e907915e31fe1",
    "url": "https://cdn.modrinth.com/data/e0bNACJD/versions/pHEgQQUE/SereneSeasons-neoforge-1.21.1-10.1.0.9.jar"
+  },
+  {
+   "nome": "simplyswords-neoforge-1.70.2-1.21.1.jar",
+   "modid": "simplyswords",
+   "grupo": "obrigatorios",
+   "tamanho": 16282660,
+   "sha512": "9a231c0068318e7f62e3d5dfd81660b3f8efdcae9bcf83cfc3637c897fed29aac1941ef8007e8b29f0badfdce0c8047cfb73cd1ea486f25c69197384adfc8dcd",
+   "url": "https://mediafilez.forgecdn.net/files/8746/1/simplyswords-neoforge-1.70.2-1.21.1.jar"
+  },
+  {
+   "nome": "SmartBrainLib-neoforge-1.21.1-1.16.11.jar",
+   "modid": "smartbrainlib",
+   "grupo": "obrigatorios",
+   "tamanho": 391053,
+   "sha512": "bfc76f6fd8c388d01b80601ad1b826f6b3f5ec5ea915e5725af129561e6bc4a10890975e6f6d2a0348d842c13042dcf1a9d0a1574fba76bce60119bee76e2dc2",
+   "url": "https://cdn.modrinth.com/data/PuyPazRT/versions/O5EpeqI3/SmartBrainLib-neoforge-1.21.1-1.16.11.jar"
   },
   {
    "nome": "sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
@@ -286,12 +638,36 @@
    "url": "https://cdn.modrinth.com/data/hMlaZH8f/versions/UqI8RVOa/sophisticatedstorage-1.21.1-1.6.31.2284.jar"
   },
   {
+   "nome": "spell_engine-neoforge-1.10.9+1.21.1.jar",
+   "modid": "spell_engine",
+   "grupo": "obrigatorios",
+   "tamanho": 4629624,
+   "sha512": "5b8006be48584abe2354f94ebea066d8f128da052039adcf8bd51247c984462b7755d45dd5dc5e0360afe964973fccc2eb652025cb1e493d036792c05700aec2",
+   "url": "https://cdn.modrinth.com/data/XvoWJaA2/versions/IYoY9AHA/spell_engine-neoforge-1.10.9%2B1.21.1.jar"
+  },
+  {
+   "nome": "spell_power-neoforge-1.6.0+1.21.1.jar",
+   "modid": "spell_power",
+   "grupo": "obrigatorios",
+   "tamanho": 222955,
+   "sha512": "b4f9ae2524783a2f1d4f16da73543f1073e17e7cb66a36235c4b54e74495d3b73892a342478cc760ec4c2bcf046578f3077af31013b48b04a9bde7facd48e281",
+   "url": "https://cdn.modrinth.com/data/8ooWzSQP/versions/RFCD8Aio/spell_power-neoforge-1.6.0%2B1.21.1.jar"
+  },
+  {
    "nome": "SSRD-2.1.1-beta-1.21.1.jar",
    "modid": "ssrd",
    "grupo": "obrigatorios",
    "tamanho": 104822,
    "sha512": "0858d3c59ab45c3ae388b0c9be4de38558f0541553d1c0bd7df2686eec4bf7d7f8b77bc20e38dce567c1c3ea25602ca78d0719c500606762adb1a39c6c088450",
    "url": "https://cdn.modrinth.com/data/fJ183v3D/versions/1yrCelAs/SSRD-2.1.1-beta-1.21.1.jar"
+  },
+  {
+   "nome": "structure_pool_api-neoforge-1.2.1+1.21.1.jar",
+   "modid": "structure_pool_api",
+   "grupo": "obrigatorios",
+   "tamanho": 140459,
+   "sha512": "e5c433ce500f1f9350b41e804aca28d80a2fb4b72d01bb997aca59968c9e255eacfccd0fafd804e2c07ab5b4dba7448211fb827453467727de2b64bf2826ce6b",
+   "url": "https://cdn.modrinth.com/data/LrYZi08Q/versions/kdWVYKdx/structure_pool_api-neoforge-1.2.1%2B1.21.1.jar"
   },
   {
    "nome": "supermartijn642corelib-1.1.30-neoforge-mc1.21.jar",
@@ -326,12 +702,68 @@
    "url": "https://mediafilez.forgecdn.net/files/9815/157/thaumaturge-1.21.1-NeoForge-1.1.1.jar"
   },
   {
+   "nome": "The_Undergarden-1.21.1-0.9.7.jar",
+   "modid": "undergarden",
+   "grupo": "obrigatorios",
+   "tamanho": 45296193,
+   "sha512": "ade00cecdf37f6af930882bf3bd5be5c12e2d8f9c991c9e4ef1afaf047306e68a5a66ca33c7535ccee9f719bfecb33b9a019cf7bf4b9a3ca352934b5ba8b2366",
+   "url": "https://mediafilez.forgecdn.net/files/9627/936/The_Undergarden-1.21.1-0.9.7.jar"
+  },
+  {
    "nome": "torchmaster-neoforge-1.21.1-21.1.13.jar",
    "modid": "torchmaster",
    "grupo": "obrigatorios",
    "tamanho": 161205,
    "sha512": "bfd009d48bef914c200b37395773372cec9bd2686eb8c726d2071d9799a13382f0c588c06caadfd5fce165eb9c34ddc38c91c890463e2dd9ae42b40b82feeeda",
    "url": "https://cdn.modrinth.com/data/Tl8ESrhX/versions/JmlakQNo/torchmaster-neoforge-1.21.1-21.1.13.jar"
+  },
+  {
+   "nome": "underwater_village-1.0.2-neoforge-1.21.1.jar",
+   "modid": "underwater_village",
+   "grupo": "obrigatorios",
+   "tamanho": 386146,
+   "sha512": "87362fb9df4851e5445d6536bbe4a149f9effb38def78ffaed6f33fe656d1333add9566983a13b2038796b6c7ac7a26961e2306c66bf5c7ca43704babc1738df",
+   "url": "https://mediafilez.forgecdn.net/files/6410/823/underwater_village-1.0.2-neoforge-1.21.1.jar"
+  },
+  {
+   "nome": "valhelsia_core-neoforge-1.21.1-1.1.4.jar",
+   "modid": "valhelsia_core",
+   "grupo": "obrigatorios",
+   "tamanho": 181220,
+   "sha512": "787de5659b46ddb188e2960582cb236255e8e4c2dc6d3bfdd033ab1c00bbf61351a38a4f8a9d47035e03f662c982a952c676e6474e6ad9d3dc5815a3c0df2d95",
+   "url": "https://cdn.modrinth.com/data/HsdNFinx/versions/cttRekq9/valhelsia_core-neoforge-1.21.1-1.1.4.jar"
+  },
+  {
+   "nome": "variantsandventures-neoforge-1.0.31-mc1.21.1.jar",
+   "modid": "variantsandventures",
+   "grupo": "obrigatorios",
+   "tamanho": 1124412,
+   "sha512": "d7839439d76b2fb3fcda50d46972b8117f36ca1278a8542bb24cd254a104f74e721c2d4d0ba84b0b14039881db2be6aa30144810ac60286270f8d43af2fdda6a",
+   "url": "https://mediafilez.forgecdn.net/files/10323/76/variantsandventures-neoforge-1.0.31-mc1.21.1.jar"
+  },
+  {
+   "nome": "Villager-API-1.21.1-neoforge-1.26.11.3.jar",
+   "modid": "villagerapi",
+   "grupo": "obrigatorios",
+   "tamanho": 251658,
+   "sha512": "7a1e091cf87062ca1210bf80b5d18bb088e3369883d581fbdd98546b3c7bc740d137da5c7a5195131d34526171a134957b5e2c97d61dcbd7c8cc0ee57cb37524",
+   "url": "https://cdn.modrinth.com/data/9Tp2Becg/versions/6MJLQYPj/Villager-API-1.21.1-neoforge-1.26.11.3.jar"
+  },
+  {
+   "nome": "villagesandpillages-neoforge-2.0.1-mc1.21.1.jar",
+   "modid": "villagesandpillages",
+   "grupo": "obrigatorios",
+   "tamanho": 153396,
+   "sha512": "bed86828f08e9b53bfccbec489e3979a64951196e8dd6dd64c0376e5eceaf4733afe5ca0b9d2401a3db01fa04bbc712bd2a390a50cb9390dadaff11717ed84e2",
+   "url": "https://mediafilez.forgecdn.net/files/10467/137/villagesandpillages-neoforge-2.0.1-mc1.21.1.jar"
+  },
+  {
+   "nome": "wizards-neoforge-3.1.3+1.21.1.jar",
+   "modid": "wizards",
+   "grupo": "obrigatorios",
+   "tamanho": 4519814,
+   "sha512": "6e093d08930e7e6582bddfb54c5d3a662d1fd2701dd7ff2d84e77b17c3258b654847778a1c28713aa991dbae2a7caf5396760edcbc1bbefc9ae42e5c28dd36d4",
+   "url": "https://mediafilez.forgecdn.net/files/8982/151/wizards-neoforge-3.1.3%2B1.21.1.jar"
   },
   {
    "nome": "chunksmith-5.1.10+1.21.1-neoforge.jar",
@@ -350,6 +782,22 @@
    "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/BoqqUsRP/DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar"
   },
   {
+   "nome": "enhanced_boss_bars-1.1.3-1.21.1-neoforge.jar",
+   "modid": "enhanced_boss_bars",
+   "grupo": "opcionais",
+   "tamanho": 249394,
+   "sha512": "bb84d7b31bd01855491c22a25d33e13dfdf7d52de432387db5b16478b97dac7ef085f6a9683d8b6667fc2dcb0a99c0e36753304224d6fdd6b2cad0e8ce290fbc",
+   "url": "https://mediafilez.forgecdn.net/files/9292/243/enhanced_boss_bars-1.1.3-1.21.1-neoforge.jar"
+  },
+  {
+   "nome": "firstperson-neoforge-2.8.0-mc1.21.1.jar",
+   "modid": "firstperson",
+   "grupo": "opcionais",
+   "tamanho": 1536953,
+   "sha512": "518ebe25d8228275a109d10f400434c87b6ff9d66c2aff6eae5d46f6b9f385cb404a9e8d717b9085d4ac3234ce40fa5a0ea9b2a542b01d76f9cf1ee2a9efb887",
+   "url": "https://mediafilez.forgecdn.net/files/10220/180/firstperson-neoforge-2.8.0-mc1.21.1.jar"
+  },
+  {
    "nome": "horizonmaps-neoforge-1.21.1-1.2.0.jar",
    "modid": "horizonmaps",
    "grupo": "opcionais",
@@ -364,6 +812,30 @@
    "tamanho": 2023379,
    "sha512": "53015918a84822896fb86bcd43e0d15c4e8550c157299463f2069b031a04ae41412028f5b57ec42814fd18c694a1735fc1f6ccc9647a00fdcb15033f9e7a0948",
    "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/bOIG2u1l/lambdynamiclights-4.8.12%2B1.21.1.jar"
+  },
+  {
+   "nome": "obscure_tooltips-neoforge-1.21.1-4.2.5.jar",
+   "modid": "obscure_tooltips",
+   "grupo": "opcionais",
+   "tamanho": 448989,
+   "sha512": "08c4259ff4ad3af1d146581f9cd30ac403c5e2cc410ed685f0a32227062a40363986b9c8af46423dce3240d417b9d8e139cbee1117d8eb50b1da7e0877815fa5",
+   "url": "https://cdn.modrinth.com/data/5vetjDBY/versions/Yo2oNdw1/obscure_tooltips-neoforge-1.21.1-4.2.5.jar"
+  },
+  {
+   "nome": "SimplyTooltips-neoforge-0.1.5.jar",
+   "modid": "simplytooltips",
+   "grupo": "opcionais",
+   "tamanho": 5512986,
+   "sha512": "7be6beb5f72c03b7c9f44568c11577f2ba50aec8d16af34d860294718cd2ab550691a8e82756d96c6f0bdd1111e2de8aa68db970c5762be659ad4aec69940ebd",
+   "url": "https://cdn.modrinth.com/data/6avVoBVB/versions/Zb6dytvm/SimplyTooltips-neoforge-0.1.5.jar"
+  },
+  {
+   "nome": "waveycapes-neoforge-1.11.4-mc1.21.1.jar",
+   "modid": "waveycapes",
+   "grupo": "opcionais",
+   "tamanho": 1773837,
+   "sha512": "efd16efc6102ed47f5f603a0d901adf1f955b693f6a47275a15d1931ca4fc0e693b633f942cf1d2e8b3520c27e4a551b5279054f35d235dfd325f44f8a9088c8",
+   "url": "https://mediafilez.forgecdn.net/files/10484/76/waveycapes-neoforge-1.11.4-mc1.21.1.jar"
   }
  ],
  "remover": [
