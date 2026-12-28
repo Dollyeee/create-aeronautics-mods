@@ -79,22 +79,22 @@ try {
   }
 } catch {
   Say "Nao consegui baixar a lista de mods. Confira sua internet e tente de novo. ($($_.Exception.Message))" Red
-  exit 1
+  return
 }
 Say ("Lista do servidor: {0} mods extras, atualizada em {1}" -f @($man.mods).Count, $man.atualizado)
 
 # 2. pasta do jogo
 try {
   if (-not $Instancia) { $Instancia = Find-Instance }
-} catch { Say $_.Exception.Message Red; exit 1 }
+} catch { Say $_.Exception.Message Red; return }
 $modsDir = Join-Path $Instancia 'mods'
-if (-not (Test-Path -LiteralPath $modsDir)) { Say "Pasta de mods nao encontrada: $modsDir" Red; exit 1 }
+if (-not (Test-Path -LiteralPath $modsDir)) { Say "Pasta de mods nao encontrada: $modsDir" Red; return }
 Say "Pasta do jogo: $Instancia"
 
 $running = @(Get-CimInstance Win32_Process -Filter "Name='javaw.exe' OR Name='java.exe'" -ErrorAction SilentlyContinue | Where-Object { $_.CommandLine -and $_.CommandLine.ToLower().Contains($Instancia.ToLower()) })
 if ($running.Count -gt 0 -and -not $SoConferir) {
   Say 'O Minecraft desse modpack esta aberto. Feche o jogo e rode o conferidor de novo.' Red
-  exit 1
+  return
 }
 
 # 3. o que existe na pasta
@@ -250,6 +250,4 @@ elseif ($problems.Count -eq 0) { if ($todo.Count -eq 0) { Say 'TUDO CERTO! Nada 
 else {
   Say 'Ficou pendente:' Red
   foreach ($p in $problems) { Say "  - $p" Red }
-  exit 2
 }
-exit 0
