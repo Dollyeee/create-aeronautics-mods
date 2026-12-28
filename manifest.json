@@ -14,6 +14,14 @@
    "url": "https://mediafilez.forgecdn.net/files/8327/782/abridged-2.0.2-neoforge-21.1.jar"
   },
   {
+   "nome": "aces_spell_utils-1.2.7.5-1.21.1.jar",
+   "modid": "aces_spell_utils",
+   "grupo": "obrigatorios",
+   "tamanho": 401499,
+   "sha512": "b521273ca9500caee79b5b8a71aafaca2ceeb110dbe8e5ccde9b5f5c80c36838bcf730887a35b030c864521696fba539d3bd6762f69e82c4ee7e12707f8c85af",
+   "url": "https://mediafilez.forgecdn.net/files/9300/944/aces_spell_utils-1.2.7.5-1.21.1.jar"
+  },
+  {
    "nome": "aerostar_redux-1.2.0.jar",
    "modid": "aerostar_redux",
    "grupo": "obrigatorios",
@@ -204,6 +212,14 @@
    "tamanho": 64124,
    "sha512": "b9775122f35f84a361342b1968ba132ab627d2b253d46e2382283af57f9d3f53e6138bb9afe7b32e992f63317c84ccadb78ec28e2791b5f97dbe9c65e4a5d289",
    "url": "https://cdn.modrinth.com/data/n8QN6Z1a/versions/w5F5wdko/bundle-api-neoforge-1.1.0.jar"
+  },
+  {
+   "nome": "citadel-2.7.1-1.21.1.jar",
+   "modid": "citadel",
+   "grupo": "obrigatorios",
+   "tamanho": 3033076,
+   "sha512": "e0d1988b9274a43fae5b5c77d022213143d2cb22a8e22caa8e38d13da35d5914cae3c97eefcc1f029afd9481f8db3362bb19ea8bd9ef18b809df15dc37570227",
+   "url": "https://cdn.modrinth.com/data/jJfV67b1/versions/ZkgKf4xj/citadel-2.7.1-1.21.1.jar"
   },
   {
    "nome": "collective-1.21.1-9.8.jar",
@@ -734,6 +750,14 @@
    "url": "https://cdn.modrinth.com/data/AqaIIO6D/versions/WxNYN3Zh/ranged_weapon_api-neoforge-3.0.0%2B1.21.1.jar"
   },
   {
+   "nome": "Rats Reborn-1.21.1-9.0.0.jar",
+   "modid": "rats",
+   "grupo": "obrigatorios",
+   "tamanho": 8385920,
+   "sha512": "33a05fa104376127cd3280110681cb70d6118672deecfd0e027bda42ddd6d0117c9dfe446e139148f93606bed325f46eb7a1267307b47a8e89d808f4f9db76fb",
+   "url": "https://mediafilez.forgecdn.net/files/8163/767/Rats%20Reborn-1.21.1-9.0.0.jar"
+  },
+  {
    "nome": "rechiseled-1.3.0-neoforge-mc1.21.jar",
    "modid": "rechiseled",
    "grupo": "obrigatorios",
@@ -1074,10 +1098,6 @@
   {
    "modid": "seedrenderer",
    "motivo": "Distant Horizons SeedGen trava o jogo ao desconectar"
-  },
-  {
-   "modid": "rats",
-   "motivo": "Rats Reborn 9.0.0 derruba o servidor dedicado; saiu do servidor"
   }
  ],
  "base": [
